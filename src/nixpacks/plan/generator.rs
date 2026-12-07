@@ -14,9 +14,9 @@ use crate::{
 use anyhow::{bail, Context, Ok, Result};
 
 // This line is automatically updated.
-// Last Modified: 2022-08-08 17:07:44 UTC+0000
-// https://github.com/NixOS/nixpkgs/commit/053fb00690945ab06650c4508b98659c6a2343b6
-static NIXPKGS_ARCHIVE: &str = "053fb00690945ab06650c4508b98659c6a2343b6";
+// Last Modified: 2026-12-07 17:01:06 UTC+0000
+// https://github.com/NixOS/nixpkgs/commit/9166c1c574e359658c018c4a8a852ded7e553a18
+static NIXPKGS_ARCHIVE: &str = "9166c1c574e359658c018c4a8a852ded7e553a18";
 
 #[derive(Clone, Default, Debug)]
 pub struct GeneratePlanOptions {
